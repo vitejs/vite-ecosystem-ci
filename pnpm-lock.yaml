@@ -219,9 +219,6 @@ importers:
       oxlint:
         specifier: ^1.95.0
         version: 1.95.0(oxlint-tsgolint@7.0.2009)
-      oxlint-tsgolint:
-        specifier: ^7.0.2009
-        version: 7.0.2009
       pacote:
         specifier: ^21.5.3
         version: 21.5.3
@@ -231,6 +228,9 @@ importers:
       simple-git-hooks:
         specifier: ^2.14.0
         version: 2.14.0
+      tsrs:
+        specifier: 7.1.0-beta.tsrs8
+        version: 7.1.0-beta.tsrs8
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -653,6 +653,58 @@ packages:
   '@sindresorhus/merge-streams@4.0.0':
     resolution: {integrity: sha512-tlqY9xq5ukxTUZBmoOp+m61cqwQD5pHJtFY3Mn8CA8ps6yghLH/Hw8UPdqg4OLmFW3IFlcXnQNmo/dh8HzXYIQ==}
     engines: {node: '>=18'}
+
+  '@tsrs/darwin-arm64@7.1.0-beta.tsrs8':
+    resolution: {integrity: sha512-NkYXTjAfcuofm7cD02uZuJjuESnP2oa5HX91eL5iA2kS3QGsFgL8TjLr/Nz5vJgrZ4fpuJJpPspbsi1NSNKXhg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@tsrs/darwin-x64@7.1.0-beta.tsrs8':
+    resolution: {integrity: sha512-k1uJk2jqVoN8uPGrsWOzWxpS8EMp3KBn7teIypea+fK34AgBpfv9wEdVhL6FqGhHEjS8/W+7BCaLzX2pE9BELA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@tsrs/linux-arm64-gnu@7.1.0-beta.tsrs8':
+    resolution: {integrity: sha512-1O5+62cjjn2kh5dPZG2h2aMlnLTi44b8i3DXcqbelftUoognYM6lV3vzC9rWLpt8OelUrs53qTlePNZZ94oSzw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@tsrs/linux-arm64-musl@7.1.0-beta.tsrs8':
+    resolution: {integrity: sha512-Upl2GYdiV7oFRw5u5/J3GNjy5MuHL8gN+NZo2bi4QvhgxTwu4LXAseNt4mtJw7WP4pvQjmVHBqbtfojW6DghyA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@tsrs/linux-x64-gnu@7.1.0-beta.tsrs8':
+    resolution: {integrity: sha512-sXVb2+gGVC/uJykt0LznsTJSceOrr4JSs/8o5kUUEH2tCQRPOP9s1yEz9L9SI5R84WG1AJ/OgBbQ3U8gVDqrsA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@tsrs/linux-x64-musl@7.1.0-beta.tsrs8':
+    resolution: {integrity: sha512-26V3qrE8e9uIvFPhEf5O+T4umg1qaer2AGeCJ3DXiM7+S231Wj3r2kohnj03Ua+RrJZBhRHU/VLj3e48AOG6uQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@tsrs/win32-arm64@7.1.0-beta.tsrs8':
+    resolution: {integrity: sha512-PlaLsYMlofXw/eoPwc+IKgseGnqyw4FRjKeK4h7oADz4bE7i+xFDtFzXLz0cwon55yfMDmc/qKnC2Q6RDKjPhQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@tsrs/win32-x64@7.1.0-beta.tsrs8':
+    resolution: {integrity: sha512-P7AToBIB8wurmEIU5d61Rfvrgn7wUPMQfQ5KQC6RdYp6uZDBBm4WY4v/01wTocHLGl03o658aPTahnUaiTei5g==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [win32]
 
   '@tufjs/canonical-json@2.0.0':
     resolution: {integrity: sha512-yVtV8zsdo8qFHe+/3kw81dSLyF7D576A5cCFCi4X7B39tWT7SekaEFUnvnWJHz+9qO7qJTah1JbrDjWKqFtdWA==}
@@ -1500,6 +1552,11 @@ packages:
     peerDependencies:
       typescript: '>=4.0.0'
 
+  tsrs@7.1.0-beta.tsrs8:
+    resolution: {integrity: sha512-lMOk3lNL2ai+EWnWRK5F6q3HpQ1mhc3omkk59fbJWQPM++pVizqlS1SL2ZRcXKf2B7wyrir2R+XhQlIvpFXTcQ==}
+    engines: {node: '>=16.20.0'}
+    hasBin: true
+
   tuf-js@4.1.0:
     resolution: {integrity: sha512-50QV99kCKH5P/Vs4E2Gzp7BopNV+KzTXqWeaxrfu5IQJBOULRsTIS9seSsOVT8ZnGXzCyx55nYWAi4qJzpZKEQ==}
     engines: {node: ^20.17.0 || >=22.9.0}
@@ -1876,6 +1933,30 @@ snapshots:
       '@sigstore/protobuf-specs': 0.5.0
 
   '@sindresorhus/merge-streams@4.0.0': {}
+
+  '@tsrs/darwin-arm64@7.1.0-beta.tsrs8':
+    optional: true
+
+  '@tsrs/darwin-x64@7.1.0-beta.tsrs8':
+    optional: true
+
+  '@tsrs/linux-arm64-gnu@7.1.0-beta.tsrs8':
+    optional: true
+
+  '@tsrs/linux-arm64-musl@7.1.0-beta.tsrs8':
+    optional: true
+
+  '@tsrs/linux-x64-gnu@7.1.0-beta.tsrs8':
+    optional: true
+
+  '@tsrs/linux-x64-musl@7.1.0-beta.tsrs8':
+    optional: true
+
+  '@tsrs/win32-arm64@7.1.0-beta.tsrs8':
+    optional: true
+
+  '@tsrs/win32-x64@7.1.0-beta.tsrs8':
+    optional: true
 
   '@tufjs/canonical-json@2.0.0': {}
 
@@ -2561,6 +2642,7 @@ snapshots:
       '@oxlint-tsgolint/linux-x64': 7.0.2009
       '@oxlint-tsgolint/win32-arm64': 7.0.2009
       '@oxlint-tsgolint/win32-x64': 7.0.2009
+    optional: true
 
   oxlint@1.95.0(oxlint-tsgolint@7.0.2009):
     optionalDependencies:
@@ -2730,6 +2812,17 @@ snapshots:
       picomatch: 4.0.7
       typescript: 7.0.2
     optional: true
+
+  tsrs@7.1.0-beta.tsrs8:
+    optionalDependencies:
+      '@tsrs/darwin-arm64': 7.1.0-beta.tsrs8
+      '@tsrs/darwin-x64': 7.1.0-beta.tsrs8
+      '@tsrs/linux-arm64-gnu': 7.1.0-beta.tsrs8
+      '@tsrs/linux-arm64-musl': 7.1.0-beta.tsrs8
+      '@tsrs/linux-x64-gnu': 7.1.0-beta.tsrs8
+      '@tsrs/linux-x64-musl': 7.1.0-beta.tsrs8
+      '@tsrs/win32-arm64': 7.1.0-beta.tsrs8
+      '@tsrs/win32-x64': 7.1.0-beta.tsrs8
 
   tuf-js@4.1.0:
     dependencies:
