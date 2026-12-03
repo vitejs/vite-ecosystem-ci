@@ -204,9 +204,6 @@ importers:
       '@types/pacote':
         specifier: ^11.1.8
         version: 11.1.8
-      '@types/semver':
-        specifier: ^7.8.0
-        version: 7.8.0
       eslint-plugin-n:
         specifier: ^18.6.0
         version: 18.6.0(eslint@10.5.0)(ts-declaration-location@1.0.7(typescript@7.0.2))(typescript@7.0.2)
@@ -222,9 +219,6 @@ importers:
       pacote:
         specifier: ^21.5.3
         version: 21.5.3
-      semver:
-        specifier: ^7.8.6
-        version: 7.8.6
       simple-git-hooks:
         specifier: ^2.14.0
         version: 2.14.0
@@ -234,6 +228,9 @@ importers:
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
+      verkit:
+        specifier: ^0.5.0
+        version: 0.5.0
 
 packages:
 
@@ -740,9 +737,6 @@ packages:
 
   '@types/pacote@11.1.8':
     resolution: {integrity: sha512-/XLR0VoTh2JEO0jJg1q/e6Rh9bxjBq9vorJuQmtT7rRrXSiWz7e7NsvXVYJQ0i8JxMlBMPPYDTnrRe7MZRFA8Q==}
-
-  '@types/semver@7.8.0':
-    resolution: {integrity: sha512-1mAINjtQCXXeLkJ9ehXkwOcBpqtLxiVtKhpUf83DdRNdQKV0iXZpaHYqRr7nj+wvxuJzoAmAwXI+sCNMv1CzLQ==}
 
   '@types/ssri@7.1.5':
     resolution: {integrity: sha512-odD/56S3B51liILSk5aXJlnYt99S6Rt9EFDDqGtJM26rKHApHcwyU/UoYHrzKkdkHMAIquGWCuHtQTbes+FRQw==}
@@ -1592,6 +1586,10 @@ packages:
     resolution: {integrity: sha512-hVDIBwsRruT73PbK7uP5ebUt+ezEtCmzZz3F59BSr2F6OVFnJ/6h8liuvdLrQ88Xmnk6/+xGGuq+pG9WwTuy3A==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
+  verkit@0.5.0:
+    resolution: {integrity: sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g==}
+    engines: {node: '>=18.12.0'}
+
   which-command@0.1.0:
     resolution: {integrity: sha512-XZyoF5/5hZtXitIwzrU4NKK+Wtbb9aB9CezUEw2Q0wlYK8NUYQxC1rRXgNueYLtBAJwXIb+/tFVk4dozciNJMA==}
     engines: {node: '>=22'}
@@ -2000,8 +1998,6 @@ snapshots:
       '@types/npm-registry-fetch': 8.0.9
       '@types/npmlog': 7.0.0
       '@types/ssri': 7.1.5
-
-  '@types/semver@7.8.0': {}
 
   '@types/ssri@7.1.5':
     dependencies:
@@ -2872,6 +2868,8 @@ snapshots:
       punycode: 2.3.1
 
   validate-npm-package-name@7.0.2: {}
+
+  verkit@0.5.0: {}
 
   which-command@0.1.0: {}
 

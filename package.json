@@ -35,16 +35,15 @@
     "@antfu/ni": "^30.6.0",
     "@types/node": "^26.6.11",
     "@types/pacote": "^11.1.8",
-    "@types/semver": "^7.8.0",
     "eslint-plugin-n": "^18.6.0",
     "lint-staged": "^17.6.3",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "pacote": "^21.5.3",
-    "semver": "^7.8.6",
     "simple-git-hooks": "^2.14.0",
     "tsrs": "7.1.0-beta.tsrs8",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "verkit": "^0.5.0"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm exec lint-staged --concurrent false"
