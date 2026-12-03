@@ -14,7 +14,7 @@ import type {
 } from './types.d.ts'
 import { detect, AGENTS, getCommand, serializeCommand } from '@antfu/ni'
 import * as actionsCore from '@actions/core'
-import * as semver from 'semver'
+import { isEqual } from 'verkit'
 import pacote from 'pacote'
 
 const isGitHubActions = !!process.env.GITHUB_ACTIONS
@@ -490,7 +490,7 @@ async function overridePackageManagerVersion(
 		: await $`${pm} --version`
 	let overrideWithVersion: string | null = null
 	if (pm === 'pnpm') {
-		if (semver.eq(versionInUse, '7.18.0')) {
+		if (isEqual(versionInUse, '7.18.0')) {
 			// avoid bug with absolute overrides in pnpm 7.18.0
 			overrideWithVersion = '7.18.1'
 		}
