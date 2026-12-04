@@ -39,9 +39,9 @@
     "lint-staged": "^17.6.3",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2009",
     "pacote": "^21.5.3",
     "simple-git-hooks": "^2.14.0",
+    "tsrs": "7.1.0-beta.tsrs8",
     "typescript": "^7.0.2",
     "verkit": "^0.5.0"
   },

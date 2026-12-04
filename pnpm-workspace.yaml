@@ -3,3 +3,13 @@ strictPeerDependencies: false
 pmOnFail: warn
 allowBuilds:
   simple-git-hooks: true
+minimumReleaseAgeExclude:
+  - '@tsrs/darwin-arm64@7.1.0-beta.tsrs8'
+  - '@tsrs/darwin-x64@7.1.0-beta.tsrs8'
+  - '@tsrs/linux-arm64-gnu@7.1.0-beta.tsrs8'
+  - '@tsrs/linux-arm64-musl@7.1.0-beta.tsrs8'
+  - '@tsrs/linux-x64-gnu@7.1.0-beta.tsrs8'
+  - '@tsrs/linux-x64-musl@7.1.0-beta.tsrs8'
+  - '@tsrs/win32-arm64@7.1.0-beta.tsrs8'
+  - '@tsrs/win32-x64@7.1.0-beta.tsrs8'
+  - tsrs@7.1.0-beta.tsrs8
