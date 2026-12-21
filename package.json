@@ -39,7 +39,7 @@
     "lint-staged": "^17.7.0",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
-    "pacote": "^21.5.3",
+    "pacote": "^22.0.2",
     "simple-git-hooks": "^2.14.0",
     "tsrs": "7.1.0",
     "typescript": "^7.1.2",
